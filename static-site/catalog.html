@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Каталог — Арина</title>
+    <meta name="description" content="Каталог школьной формы «Арина»: фильтры по размеру, цвету и типу, сортировка по цене и популярности." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+
+    <header class="topbar">
+      <div class="container topbar__row">
+        <a class="brand" href="./index.html" aria-label="Арина — на главную">
+          <span class="brand__mark" aria-hidden="true">А</span>
+          <span class="brand__text">
+            <span class="brand__name">Арина</span>
+            <span class="brand__tag">каталог</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a href="./catalog.html">Каталог</a>
+          <a href="./about.html">О нас</a>
+          <a href="./contacts.html">Контакты</a>
+        </nav>
+
+        <div class="actions">
+          <a class="pill" href="tel:+79181244488">+7 (918) 124‑44‑88</a>
+          <a class="pill pill--dark" href="./cart.html">
+            Корзина
+            <span
+              data-cart-badge
+              style="display:none; margin-left:8px; min-width:22px; height:22px; border-radius:999px; background:#fff; color:#0f172a; font-weight:900; align-items:center; justify-content:center; padding:0 7px;"
+              >0</span
+            >
+          </a>
+          <button class="iconBtn burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>☰</button>
+        </div>
+      </div>
+
+      <div class="mobile" data-mobile style="display:none">
+        <div class="container" style="padding: 12px 0 18px">
+          <div class="row" style="justify-content: space-between">
+            <b>Меню</b>
+            <button class="iconBtn" type="button" aria-label="Закрыть" data-mobile-close>✕</button>
+          </div>
+          <div class="grid" style="margin-top: 10px">
+            <a class="pill" href="./catalog.html">Каталог</a>
+            <a class="pill" href="./about.html">О нас</a>
+            <a class="pill" href="./contacts.html">Контакты</a>
+            <a class="pill pill--dark" href="./cart.html">Корзина</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h1 class="section__title">Каталог</h1>
+            <p class="muted">Фильтры: размер, цвет, тип. Сортировка: цена / популярность.</p>
+          </div>
+        </div>
+
+        <div class="layout">
+          <aside class="sidebar" aria-label="Фильтры">
+            <div class="field">
+              <div class="label">Категория</div>
+              <div class="chips">
+                <button class="chip is-active" type="button">Все</button>
+                <a class="chip" href="./catalog.html?category=girls">Девочки</a>
+                <a class="chip" href="./catalog.html?category=boys">Мальчики</a>
+                <a class="chip" href="./catalog.html?category=accessories">Аксессуары</a>
+              </div>
+              <div class="hint">В этой HTML‑версии фильтры — примеры UI.</div>
+            </div>
+
+            <div class="field">
+              <div class="label">Размер</div>
+              <select class="input" aria-label="Размер">
+                <option>Любой</option>
+                <option>116</option>
+                <option>122</option>
+                <option>128</option>
+                <option>134</option>
+                <option>140</option>
+                <option>146</option>
+                <option>152</option>
+                <option>158</option>
+                <option>164</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <div class="label">Цвет</div>
+              <select class="input" aria-label="Цвет">
+                <option>Любой</option>
+                <option>Тёмно‑синий</option>
+                <option>Чёрный</option>
+                <option>Белый</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <div class="label">Тип</div>
+              <select class="input" aria-label="Тип">
+                <option>Любой</option>
+                <option>Футболки</option>
+                <option>Шорты</option>
+                <option>Юбки‑шорты</option>
+                <option>Куртки</option>
+              </select>
+            </div>
+          </aside>
+
+          <section aria-label="Список товаров">
+            <div class="toolbar">
+              <div class="count">Показано: 8</div>
+              <div class="field" style="margin:0; min-width: 220px">
+                <div class="label">Сортировка</div>
+                <select class="input" aria-label="Сортировка">
+                  <option>По популярности</option>
+                  <option>По цене (возрастание)</option>
+                  <option>По цене (убывание)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid--3">
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Футболка базовая «Классика»</h3>
+                  <p class="card__text">Тёмно‑синий • 122–152</p>
+                  <div class="row">
+                    <span class="price">790 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1001">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1001" data-name="Футболка базовая «Классика»" data-price="790" data-color="Тёмно‑синий" data-size="128">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Футболка базовая «Классика»</h3>
+                  <p class="card__text">Белый • 122–158</p>
+                  <div class="row">
+                    <span class="price">790 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1002">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1002" data-name="Футболка базовая «Классика»" data-price="790" data-color="Белый" data-size="134">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Шорты «Everyday»</h3>
+                  <p class="card__text">Тёмно‑синий • 116–146</p>
+                  <div class="row">
+                    <span class="price">1 090 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1003">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1003" data-name="Шорты «Everyday»" data-price="1090" data-color="Тёмно‑синий" data-size="128">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Шорты «Everyday»</h3>
+                  <p class="card__text">Чёрный • 116–152</p>
+                  <div class="row">
+                    <span class="price">1 090 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1004">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1004" data-name="Шорты «Everyday»" data-price="1090" data-color="Чёрный" data-size="134">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Юбка‑шорты «Smart»</h3>
+                  <p class="card__text">Тёмно‑синий • 122–164</p>
+                  <div class="row">
+                    <span class="price">1 490 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1005">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1005" data-name="Юбка‑шорты «Smart»" data-price="1490" data-color="Тёмно‑синий" data-size="146">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Юбка‑шорты «Smart»</h3>
+                  <p class="card__text">Чёрный • 122–158</p>
+                  <div class="row">
+                    <span class="price">1 490 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1006">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1006" data-name="Юбка‑шорты «Smart»" data-price="1490" data-color="Чёрный" data-size="140">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Куртка «City»</h3>
+                  <p class="card__text">Тёмно‑синий • 128–164</p>
+                  <div class="row">
+                    <span class="price">3 990 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1007">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1007" data-name="Куртка «City»" data-price="3990" data-color="Тёмно‑синий" data-size="152">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__img" aria-hidden="true"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Куртка «City»</h3>
+                  <p class="card__text">Чёрный • 128–164</p>
+                  <div class="row">
+                    <span class="price">3 990 ₽</span>
+                    <div class="row" style="gap:8px">
+                      <a class="link" href="./product.html?id=p-1008">Открыть</a>
+                      <button class="link" type="button" data-quick-add data-id="p-1008" data-name="Куртка «City»" data-price="3990" data-color="Чёрный" data-size="146">В корзину</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <div>
+          <b>Арина</b>
+          <div style="margin-top: 6px; font-size: 13px; color: var(--muted-2)">Интернет‑магазин школьной формы</div>
+        </div>
+        <div class="row" style="gap:10px">
+          <a class="link" href="./contacts.html">Контакты</a>
+          <span style="color: var(--border)">•</span>
+          <span style="font-size: 13px">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+

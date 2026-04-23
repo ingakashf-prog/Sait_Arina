@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>О нас — Арина</title>
+    <meta name="description" content="О магазине школьной формы «Арина» (Новороссийск)." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+
+    <header class="topbar">
+      <div class="container topbar__row">
+        <a class="brand" href="./index.html" aria-label="Арина — на главную">
+          <span class="brand__mark" aria-hidden="true">А</span>
+          <span class="brand__text">
+            <span class="brand__name">Арина</span>
+            <span class="brand__tag">о магазине</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a href="./catalog.html">Каталог</a>
+          <a href="./about.html">О нас</a>
+          <a href="./contacts.html">Контакты</a>
+        </nav>
+
+        <div class="actions">
+          <a class="pill" href="tel:+79181244488">+7 (918) 124‑44‑88</a>
+          <a class="pill pill--dark" href="./cart.html">
+            Корзина
+            <span
+              data-cart-badge
+              style="display:none; margin-left:8px; min-width:22px; height:22px; border-radius:999px; background:#fff; color:#0f172a; font-weight:900; align-items:center; justify-content:center; padding:0 7px;"
+              >0</span
+            >
+          </a>
+          <button class="iconBtn burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>☰</button>
+        </div>
+      </div>
+
+      <div class="mobile" data-mobile style="display:none">
+        <div class="container" style="padding: 12px 0 18px">
+          <div class="row" style="justify-content: space-between">
+            <b>Меню</b>
+            <button class="iconBtn" type="button" aria-label="Закрыть" data-mobile-close>✕</button>
+          </div>
+          <div class="grid" style="margin-top: 10px">
+            <a class="pill" href="./catalog.html">Каталог</a>
+            <a class="pill" href="./about.html">О нас</a>
+            <a class="pill" href="./contacts.html">Контакты</a>
+            <a class="pill pill--dark" href="./cart.html">Корзина</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h1 class="section__title">О нас</h1>
+            <p class="muted">Магазин школьной формы «Арина», г. Новороссийск.</p>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 1.1fr .9fr; align-items:start">
+          <section class="panel">
+            <h2 class="h2" style="font-size: 22px">Наша идея</h2>
+            <p class="desc">
+              Делать школьную форму аккуратной и практичной: базовые цвета, понятные размеры, удобная посадка и материалы,
+              которые выдерживают ежедневную нагрузку.
+            </p>
+            <div class="divider"></div>
+            <h3 class="card__title">Что вы найдёте</h3>
+            <ul class="list">
+              <li>Футболки, шорты, юбки‑шорты, куртки — базовый гардероб</li>
+              <li>Тёмно‑синий, чёрный, белый — под требования школ</li>
+              <li>Удобная корзина и оформление заказа (в демо‑версии)</li>
+            </ul>
+          </section>
+
+          <aside class="summary">
+            <h3 class="card__title" style="margin:0">Контакты</h3>
+            <p class="muted" style="margin-top:8px">Если нужно — поможем с выбором размера.</p>
+            <div class="divider"></div>
+            <div class="sumRow"><span>Телефон</span><b><a href="tel:+79181244488">+7 (918) 124‑44‑88</a></b></div>
+            <div class="sumRow"><span>Город</span><b>Новороссийск</b></div>
+            <div class="divider"></div>
+            <a class="btn btn--primary btn--wide" href="./catalog.html">Перейти в каталог</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <div>
+          <b>Арина</b>
+          <div style="margin-top: 6px; font-size: 13px; color: var(--muted-2)">Интернет‑магазин школьной формы</div>
+        </div>
+        <div class="row" style="gap:10px">
+          <a class="link" href="./contacts.html">Контакты</a>
+          <span style="color: var(--border)">•</span>
+          <span style="font-size: 13px">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+

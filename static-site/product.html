@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Товар — Арина</title>
+    <meta name="description" content="Страница товара школьной формы «Арина»: фото, цена, выбор размера, добавление в корзину." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+
+    <header class="topbar">
+      <div class="container topbar__row">
+        <a class="brand" href="./index.html" aria-label="Арина — на главную">
+          <span class="brand__mark" aria-hidden="true">А</span>
+          <span class="brand__text">
+            <span class="brand__name">Арина</span>
+            <span class="brand__tag">карточка товара</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a href="./catalog.html">Каталог</a>
+          <a href="./about.html">О нас</a>
+          <a href="./contacts.html">Контакты</a>
+        </nav>
+
+        <div class="actions">
+          <a class="pill" href="tel:+79181244488">+7 (918) 124‑44‑88</a>
+          <a class="pill pill--dark" href="./cart.html">
+            Корзина
+            <span
+              data-cart-badge
+              style="display:none; margin-left:8px; min-width:22px; height:22px; border-radius:999px; background:#fff; color:#0f172a; font-weight:900; align-items:center; justify-content:center; padding:0 7px;"
+              >0</span
+            >
+          </a>
+          <button class="iconBtn burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>☰</button>
+        </div>
+      </div>
+
+      <div class="mobile" data-mobile style="display:none">
+        <div class="container" style="padding: 12px 0 18px">
+          <div class="row" style="justify-content: space-between">
+            <b>Меню</b>
+            <button class="iconBtn" type="button" aria-label="Закрыть" data-mobile-close>✕</button>
+          </div>
+          <div class="grid" style="margin-top: 10px">
+            <a class="pill" href="./catalog.html">Каталог</a>
+            <a class="pill" href="./about.html">О нас</a>
+            <a class="pill" href="./contacts.html">Контакты</a>
+            <a class="pill pill--dark" href="./cart.html">Корзина</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <div class="row" style="justify-content: space-between; margin-bottom: 12px">
+          <a class="link" href="./catalog.html">← Назад в каталог</a>
+          <span class="count">ID из URL: <code style="background: rgba(2,6,23,.04); padding: 3px 8px; border-radius: 10px; border: 1px solid var(--border)">?id=...</code></span>
+        </div>
+
+        <div class="productPage">
+          <section class="gallery" aria-label="Галерея">
+            <div class="gallery__img" aria-hidden="true"></div>
+          </section>
+
+          <section class="panel" aria-label="Информация о товаре">
+            <h1 class="h2">Юбка‑шорты «Smart»</h1>
+            <div class="row" style="margin-top: 10px">
+              <span class="price" style="font-size: 22px">1 490 ₽</span>
+              <span class="pill">Тёмно‑синий</span>
+            </div>
+
+            <p class="desc">
+              Смотрится как юбка, но внутри шорты — удобно для активного школьного дня. В этой HTML‑версии данные товара
+              статичны (пример).
+            </p>
+
+            <div class="divider" role="separator"></div>
+
+            <div class="selectRow">
+              <label class="field" style="margin:0; min-width: 220px">
+                <span class="label">Размер</span>
+                <select class="input" data-size-select>
+                  <option value="122">122</option>
+                  <option value="128">128</option>
+                  <option value="134">134</option>
+                  <option value="140" selected>140</option>
+                  <option value="146">146</option>
+                  <option value="152">152</option>
+                  <option value="158">158</option>
+                  <option value="164">164</option>
+                </select>
+              </label>
+              <button
+                class="btn btn--primary"
+                type="button"
+                data-add-to-cart
+                data-id="p-1005"
+                data-name="Юбка‑шорты «Smart»"
+                data-price="1490"
+                data-color="Тёмно‑синий"
+              >
+                Добавить в корзину
+              </button>
+            </div>
+
+            <div class="hint">После добавления откройте страницу «Корзина».</div>
+
+            <div data-toast style="display:none; margin-top: 12px" class="toast">
+              <div class="ok">Готово!</div>
+              <div class="hint">Товар добавлен в корзину.</div>
+            </div>
+
+            <div class="divider" role="separator"></div>
+
+            <h2 class="card__title" style="font-size: 16px">Описание</h2>
+            <ul class="list">
+              <li>Эластичная талия</li>
+              <li>Ткань держит форму</li>
+              <li>Уход: стирка 30°C</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="section" style="padding-bottom: 0">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Похожие товары</h2>
+              <p class="muted">Пример блока рекомендаций.</p>
+            </div>
+          </div>
+          <div class="grid grid--3">
+            <article class="card">
+              <div class="card__img" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Юбка‑шорты «Smart»</h3>
+                <p class="card__text">Чёрный • 122–158</p>
+                <div class="row">
+                  <span class="price">1 490 ₽</span>
+                  <a class="link" href="./product.html?id=p-1006">Открыть</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card__img" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Футболка базовая «Классика»</h3>
+                <p class="card__text">Белый • 122–158</p>
+                <div class="row">
+                  <span class="price">790 ₽</span>
+                  <a class="link" href="./product.html?id=p-1002">Открыть</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card__img" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Куртка «City»</h3>
+                <p class="card__text">Чёрный • 128–164</p>
+                <div class="row">
+                  <span class="price">3 990 ₽</span>
+                  <a class="link" href="./product.html?id=p-1008">Открыть</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <div>
+          <b>Арина</b>
+          <div style="margin-top: 6px; font-size: 13px; color: var(--muted-2)">Интернет‑магазин школьной формы</div>
+        </div>
+        <div class="row" style="gap:10px">
+          <a class="link" href="./contacts.html">Контакты</a>
+          <span style="color: var(--border)">•</span>
+          <span style="font-size: 13px">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+

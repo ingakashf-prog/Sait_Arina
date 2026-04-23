@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Корзина — Арина</title>
+    <meta name="description" content="Корзина интернет‑магазина школьной формы «Арина»: количество, удаление, итоговая сумма." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+
+    <header class="topbar">
+      <div class="container topbar__row">
+        <a class="brand" href="./index.html" aria-label="Арина — на главную">
+          <span class="brand__mark" aria-hidden="true">А</span>
+          <span class="brand__text">
+            <span class="brand__name">Арина</span>
+            <span class="brand__tag">корзина</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a href="./catalog.html">Каталог</a>
+          <a href="./about.html">О нас</a>
+          <a href="./contacts.html">Контакты</a>
+        </nav>
+
+        <div class="actions">
+          <a class="pill" href="tel:+79181244488">+7 (918) 124‑44‑88</a>
+          <a class="pill pill--dark" href="./cart.html">
+            Корзина
+            <span
+              data-cart-badge
+              style="display:none; margin-left:8px; min-width:22px; height:22px; border-radius:999px; background:#fff; color:#0f172a; font-weight:900; align-items:center; justify-content:center; padding:0 7px;"
+              >0</span
+            >
+          </a>
+          <button class="iconBtn burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>☰</button>
+        </div>
+      </div>
+
+      <div class="mobile" data-mobile style="display:none">
+        <div class="container" style="padding: 12px 0 18px">
+          <div class="row" style="justify-content: space-between">
+            <b>Меню</b>
+            <button class="iconBtn" type="button" aria-label="Закрыть" data-mobile-close>✕</button>
+          </div>
+          <div class="grid" style="margin-top: 10px">
+            <a class="pill" href="./catalog.html">Каталог</a>
+            <a class="pill" href="./about.html">О нас</a>
+            <a class="pill" href="./contacts.html">Контакты</a>
+            <a class="pill pill--dark" href="./cart.html">Корзина</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="section" data-cart-root>
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h1 class="section__title">Корзина</h1>
+            <p class="muted">Товаров: <b data-cart-count>0</b></p>
+          </div>
+          <a class="link" href="./catalog.html">Продолжить покупки</a>
+        </div>
+
+        <div class="cart">
+          <section class="cartList" data-cart-list aria-label="Товары в корзине"></section>
+
+          <aside class="summary" aria-label="Итог">
+            <h2 class="card__title" style="font-size: 16px; margin:0">Итог</h2>
+            <div class="sumRow">
+              <span>Сумма</span>
+              <b class="sumTotal" data-cart-total>0 ₽</b>
+            </div>
+            <div class="sumRow">
+              <span>Доставка</span>
+              <span class="ok">рассчитаем при подтверждении</span>
+            </div>
+            <div class="divider" role="separator"></div>
+            <a class="btn btn--primary btn--wide" href="./checkout.html">Оформить заказ</a>
+            <div class="hint">Оплата: при получении (пример).</div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <div>
+          <b>Арина</b>
+          <div style="margin-top: 6px; font-size: 13px; color: var(--muted-2)">Интернет‑магазин школьной формы</div>
+        </div>
+        <div class="row" style="gap:10px">
+          <a class="link" href="./contacts.html">Контакты</a>
+          <span style="color: var(--border)">•</span>
+          <span style="font-size: 13px">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+

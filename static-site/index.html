@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Арина — интернет‑магазин школьной формы</title>
+    <meta
+      name="description"
+      content="Интернет‑магазин школьной формы «Арина» (Новороссийск): базовые цвета (тёмно‑синий, чёрный, белый), доставка и возврат."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+
+    <header class="topbar">
+      <div class="container topbar__row">
+        <a class="brand" href="./index.html" aria-label="Арина — на главную">
+          <span class="brand__mark" aria-hidden="true">А</span>
+          <span class="brand__text">
+            <span class="brand__name">Арина</span>
+            <span class="brand__tag">школьная форма • Новороссийск</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <a href="./catalog.html">Каталог</a>
+          <a href="./about.html">О нас</a>
+          <a href="./contacts.html">Контакты</a>
+        </nav>
+
+        <div class="actions">
+          <a class="pill" href="tel:+79181244488" aria-label="Позвонить">+7 (918) 124‑44‑88</a>
+          <a class="pill pill--dark" href="./cart.html">
+            Корзина
+            <span
+              data-cart-badge
+              style="display:none; margin-left:8px; min-width:22px; height:22px; border-radius:999px; background:#fff; color:#0f172a; font-weight:900; align-items:center; justify-content:center; padding:0 7px;"
+              >0</span
+            >
+          </a>
+          <button class="iconBtn burger" type="button" aria-label="Открыть меню" aria-expanded="false" data-burger>☰</button>
+        </div>
+      </div>
+
+      <div class="mobile" data-mobile style="display:none">
+        <div class="container" style="padding: 12px 0 18px">
+          <div class="row" style="justify-content: space-between">
+            <b>Меню</b>
+            <button class="iconBtn" type="button" aria-label="Закрыть" data-mobile-close>✕</button>
+          </div>
+          <div class="grid" style="margin-top: 10px">
+            <a class="pill" href="./catalog.html">Каталог</a>
+            <a class="pill" href="./about.html">О нас</a>
+            <a class="pill" href="./contacts.html">Контакты</a>
+            <a class="pill pill--dark" href="./cart.html">Корзина</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div>
+            <div class="badge">Коллекция к школе • базовые цвета</div>
+            <h1>Школьная форма «Арина» — аккуратно и удобно на каждый день</h1>
+            <p class="lead">
+              Минималистичный e‑commerce дизайн, понятная навигация и корзина. Это статическая HTML‑версия — позже легко
+              заменить мок‑данные на CMS/БД.
+            </p>
+            <div class="cta">
+              <a class="btn btn--primary" href="./catalog.html">Перейти в каталог</a>
+              <a class="btn" href="./contacts.html">Где мы находимся</a>
+            </div>
+
+            <div class="stats" aria-label="Преимущества">
+              <div class="stat">
+                <b>Качество</b>
+                <span>практичные ткани</span>
+              </div>
+              <div class="stat">
+                <b>Доставка</b>
+                <span>курьер / самовывоз</span>
+              </div>
+              <div class="stat">
+                <b>Возврат</b>
+                <span>7 дней</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="heroCard" aria-label="Категории">
+            <div class="heroCard__box">
+              <div class="heroCard__title">Популярные категории</div>
+              <div class="heroCard__text">Мальчики / девочки / аксессуары</div>
+              <div class="heroCard__grid">
+                <a class="mini" href="./catalog.html?category=girls">
+                  <b>Девочки</b>
+                  <span>юбки‑шорты, футболки, куртки</span>
+                </a>
+                <a class="mini" href="./catalog.html?category=boys">
+                  <b>Мальчики</b>
+                  <span>шорты, футболки, куртки</span>
+                </a>
+                <a class="mini" href="./catalog.html?category=accessories">
+                  <b>Аксессуары</b>
+                  <span>белые базовые элементы</span>
+                </a>
+                <a class="mini" href="./catalog.html">
+                  <b>Каталог</b>
+                  <span>все товары и фильтры</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title">Популярные товары</h2>
+              <p class="muted">Быстрый просмотр и добавление в корзину.</p>
+            </div>
+            <a class="link" href="./catalog.html">В каталог</a>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card">
+              <div class="card__img" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Футболка базовая «Классика»</h3>
+                <p class="card__text">Тёмно‑синий • размеры 122–152</p>
+                <div class="row">
+                  <span class="price">790 ₽</span>
+                  <button
+                    class="link"
+                    type="button"
+                    data-quick-add
+                    data-id="p-1001"
+                    data-name="Футболка базовая «Классика»"
+                    data-price="790"
+                    data-color="Тёмно‑синий"
+                    data-size="128"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__img" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Юбка‑шорты «Smart»</h3>
+                <p class="card__text">Тёмно‑синий • размеры 122–164</p>
+                <div class="row">
+                  <span class="price">1 490 ₽</span>
+                  <button
+                    class="link"
+                    type="button"
+                    data-quick-add
+                    data-id="p-1005"
+                    data-name="Юбка‑шорты «Smart»"
+                    data-price="1490"
+                    data-color="Тёмно‑синий"
+                    data-size="140"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__img" aria-hidden="true"></div>
+              <div class="card__body">
+                <h3 class="card__title">Куртка «City»</h3>
+                <p class="card__text">Чёрный • размеры 128–164</p>
+                <div class="row">
+                  <span class="price">3 990 ₽</span>
+                  <button
+                    class="link"
+                    type="button"
+                    data-quick-add
+                    data-id="p-1008"
+                    data-name="Куртка «City»"
+                    data-price="3990"
+                    data-color="Чёрный"
+                    data-size="152"
+                  >
+                    В корзину
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <div>
+          <b>Арина</b>
+          <div style="margin-top: 6px; font-size: 13px; color: var(--muted-2)">Интернет‑магазин школьной формы</div>
+        </div>
+        <div class="row" style="gap:10px">
+          <a class="link" href="./contacts.html">Контакты</a>
+          <span style="color: var(--border)">•</span>
+          <span style="font-size: 13px">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+

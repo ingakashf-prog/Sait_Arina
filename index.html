@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Магазин школьной формы «Арина» — форма для девочек и мальчиков. Подбор по росту, доставка, обмен размеров." />
+    <title>Арина — магазин школьной формы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к содержанию</a>
+
+    <header class="header" id="top">
+      <div class="container header__row">
+        <a class="brand" href="#top" aria-label="Арина — на главную">
+          <span class="brand__logo" aria-hidden="true">А</span>
+          <span class="brand__text">
+            <span class="brand__name">Арина</span>
+            <span class="brand__tag">школьная форма</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация по сайту">
+          <a class="nav__link" href="#catalog">Каталог</a>
+          <a class="nav__link" href="#benefits">Преимущества</a>
+          <a class="nav__link" href="#sizes">Подбор размера</a>
+          <a class="nav__link" href="#reviews">Отзывы</a>
+          <a class="nav__link" href="#faq">FAQ</a>
+          <a class="nav__link" href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="pill pill--ghost" href="tel:+79990000000" aria-label="Позвонить">+7 (999) 000‑00‑00</a>
+          <a class="pill pill--accent" href="#order">Заказать</a>
+          <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+            <span class="burger__line"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile" id="mobileMenu" hidden>
+        <div class="container mobile__panel" role="dialog" aria-label="Мобильное меню">
+          <div class="mobile__top">
+            <div class="mobile__title">Меню</div>
+            <button class="iconBtn" type="button" aria-label="Закрыть меню" data-close-menu>✕</button>
+          </div>
+          <div class="mobile__links">
+            <a class="mobile__link" href="#catalog">Каталог</a>
+            <a class="mobile__link" href="#benefits">Преимущества</a>
+            <a class="mobile__link" href="#sizes">Подбор размера</a>
+            <a class="mobile__link" href="#reviews">Отзывы</a>
+            <a class="mobile__link" href="#faq">FAQ</a>
+            <a class="mobile__link" href="#contacts">Контакты</a>
+          </div>
+          <div class="mobile__cta">
+            <a class="pill pill--ghost" href="tel:+79990000000">Позвонить</a>
+            <a class="pill pill--accent" href="#order">Оставить заявку</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="badge">К 1 сентября — без стресса</div>
+            <h1 class="h1">Школьная форма «Арина» — аккуратно, удобно, на каждый день</h1>
+            <p class="lead">
+              Подберём комплект по росту и полноте, расскажем про ткани и уход. Доставка по городу и отправка в регионы.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#catalog">Смотреть модели</a>
+              <a class="btn btn--secondary" href="#order">Подобрать размер</a>
+            </div>
+            <div class="hero__meta">
+              <div class="metaCard">
+                <div class="metaCard__k">1–2 дня</div>
+                <div class="metaCard__v">доставка по городу</div>
+              </div>
+              <div class="metaCard">
+                <div class="metaCard__k">Обмен</div>
+                <div class="metaCard__v">размера в течение 7 дней</div>
+              </div>
+              <div class="metaCard">
+                <div class="metaCard__k">Ткани</div>
+                <div class="metaCard__v">не мнутся, дышат</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="poster">
+              <div class="poster__top">
+                <div class="poster__chip">Комплекты</div>
+                <div class="poster__chip poster__chip--soft">Девочки / Мальчики</div>
+              </div>
+              <div class="poster__mid">
+                <div class="poster__card poster__card--tall">
+                  <div class="poster__hint">Сарафаны и юбки</div>
+                  <div class="poster__price">от 1 990 ₽</div>
+                </div>
+                <div class="poster__stack">
+                  <div class="poster__card">
+                    <div class="poster__hint">Жилеты и жакеты</div>
+                    <div class="poster__price">от 2 490 ₽</div>
+                  </div>
+                  <div class="poster__card poster__card--dark">
+                    <div class="poster__hint">Брюки и рубашки</div>
+                    <div class="poster__price">от 1 590 ₽</div>
+                  </div>
+                </div>
+              </div>
+              <div class="poster__bottom">
+                <div class="poster__note">Соберём комплект за 15 минут в магазине</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="catalog">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="h2">Каталог</h2>
+              <p class="muted">Базовые модели и комплекты — аккуратные посадки, спокойные цвета, прочная фурнитура.</p>
+            </div>
+            <div class="filters" role="tablist" aria-label="Фильтр каталога">
+              <button class="chip is-active" type="button" data-filter="all" role="tab" aria-selected="true">Все</button>
+              <button class="chip" type="button" data-filter="girls" role="tab" aria-selected="false">Девочкам</button>
+              <button class="chip" type="button" data-filter="boys" role="tab" aria-selected="false">Мальчикам</button>
+              <button class="chip" type="button" data-filter="classic" role="tab" aria-selected="false">Классика</button>
+            </div>
+          </div>
+
+          <div class="grid cards" aria-label="Товары">
+            <article class="card" data-tags="girls classic">
+              <div class="card__img">
+                <div class="ph ph--1"></div>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Сарафан «Лицей»</h3>
+                <p class="card__text">Плотный трикотаж, не просвечивает. Удобные лямки, карманы.</p>
+                <div class="card__row">
+                  <span class="price">1 990 ₽</span>
+                  <a class="link" href="#order" data-prefill="Сарафан «Лицей»">Заказать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-tags="girls">
+              <div class="card__img">
+                <div class="ph ph--2"></div>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Юбка «Классика»</h3>
+                <p class="card__text">Посадка по талии, мягкая резинка, ткань держит форму.</p>
+                <div class="card__row">
+                  <span class="price">1 590 ₽</span>
+                  <a class="link" href="#order" data-prefill="Юбка «Классика»">Заказать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-tags="boys classic">
+              <div class="card__img">
+                <div class="ph ph--3"></div>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Брюки «Старт»</h3>
+                <p class="card__text">Усиленные швы, регулируемая талия, удобные карманы.</p>
+                <div class="card__row">
+                  <span class="price">1 790 ₽</span>
+                  <a class="link" href="#order" data-prefill="Брюки «Старт»">Заказать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-tags="boys">
+              <div class="card__img">
+                <div class="ph ph--4"></div>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Жилет «Премьер»</h3>
+                <p class="card__text">Лёгкая ткань, аккуратный силуэт, не сковывает движения.</p>
+                <div class="card__row">
+                  <span class="price">2 490 ₽</span>
+                  <a class="link" href="#order" data-prefill="Жилет «Премьер»">Заказать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-tags="classic">
+              <div class="card__img">
+                <div class="ph ph--5"></div>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Жакет «Гимназия»</h3>
+                <p class="card__text">Сидит «как взрослый», но удобный. Подклад дышащий.</p>
+                <div class="card__row">
+                  <span class="price">3 990 ₽</span>
+                  <a class="link" href="#order" data-prefill="Жакет «Гимназия»">Заказать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-tags="girls">
+              <div class="card__img">
+                <div class="ph ph--6"></div>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Блузка «Белый день»</h3>
+                <p class="card__text">Мягкая ткань, воротник держит форму, легко гладится.</p>
+                <div class="card__row">
+                  <span class="price">1 290 ₽</span>
+                  <a class="link" href="#order" data-prefill="Блузка «Белый день»">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="section__foot">
+            <div class="note">
+              Нужен определённый цвет/эмблема школы? Оставьте заявку — подскажем наличие и варианты пошива.
+            </div>
+            <a class="btn btn--secondary" href="#order">Уточнить наличие</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="benefits">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="h2">Почему «Арина»</h2>
+              <p class="muted">Мы делаем форму практичной: чтобы детям было удобно, а родителям — спокойно.</p>
+            </div>
+          </div>
+
+          <div class="grid benefits">
+            <div class="bCard">
+              <div class="bCard__icon" aria-hidden="true">✓</div>
+              <h3 class="bCard__title">Удобные посадки</h3>
+              <p class="bCard__text">Модели рассчитаны на активный день: уроки, перемены, кружки.</p>
+            </div>
+            <div class="bCard">
+              <div class="bCard__icon" aria-hidden="true">🧵</div>
+              <h3 class="bCard__title">Ткани на каждый день</h3>
+              <p class="bCard__text">Не мнутся, не «скатываются», комфортны в помещении и на улице.</p>
+            </div>
+            <div class="bCard">
+              <div class="bCard__icon" aria-hidden="true">↩</div>
+              <h3 class="bCard__title">Обмен размера</h3>
+              <p class="bCard__text">Если не подошло — обменяем при сохранении ярлыков и чека.</p>
+            </div>
+            <div class="bCard">
+              <div class="bCard__icon" aria-hidden="true">📦</div>
+              <h3 class="bCard__title">Доставка</h3>
+              <p class="bCard__text">По городу 1–2 дня. В регионы отправим СДЭК/Почтой.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sizes">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="h2">Подбор размера</h2>
+              <p class="muted">Оставьте рост и параметры — мы предложим подходящие модели и запас «на вырост».</p>
+            </div>
+          </div>
+
+          <div class="grid sizeGrid">
+            <div class="sizeInfo">
+              <h3 class="h3">Как измерить</h3>
+              <ol class="steps">
+                <li><strong>Рост</strong> — без обуви, ровно у стены.</li>
+                <li><strong>Грудь</strong> — по выступающим точкам, сантиметр не перетягивать.</li>
+                <li><strong>Талия</strong> — по естественной линии талии.</li>
+                <li><strong>Бёдра</strong> — по самой широкой части.</li>
+              </ol>
+              <div class="callout">
+                Если сомневаетесь между двумя размерами — напишите, подскажем по конкретной модели.
+              </div>
+            </div>
+
+            <div class="tableWrap" role="region" aria-label="Пример размерной сетки" tabindex="0">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Рост, см</th>
+                    <th>Грудь, см</th>
+                    <th>Талия, см</th>
+                    <th>Размер</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>122–128</td>
+                    <td>60–64</td>
+                    <td>54–57</td>
+                    <td>128</td>
+                  </tr>
+                  <tr>
+                    <td>134–140</td>
+                    <td>64–70</td>
+                    <td>56–60</td>
+                    <td>140</td>
+                  </tr>
+                  <tr>
+                    <td>146–152</td>
+                    <td>70–78</td>
+                    <td>60–66</td>
+                    <td>152</td>
+                  </tr>
+                  <tr>
+                    <td>158–164</td>
+                    <td>78–86</td>
+                    <td>66–72</td>
+                    <td>164</td>
+                  </tr>
+                </tbody>
+              </table>
+              <div class="hint">Точная сетка зависит от модели — уточняем при заказе.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="reviews">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="h2">Отзывы</h2>
+              <p class="muted">Коротко и по делу — то, что чаще всего отмечают родители.</p>
+            </div>
+          </div>
+
+          <div class="grid reviews">
+            <figure class="rCard">
+              <blockquote class="rCard__q">«Сарафан не мнётся, ребёнку удобно весь день. Подобрали размер быстро.»</blockquote>
+              <figcaption class="rCard__a">Марина, 2 класс</figcaption>
+            </figure>
+            <figure class="rCard">
+              <blockquote class="rCard__q">«Брюки пережили четверть — колени целые. Качество отличное.»</blockquote>
+              <figcaption class="rCard__a">Игорь, 5 класс</figcaption>
+            </figure>
+            <figure class="rCard">
+              <blockquote class="rCard__q">«Обменяли размер без проблем. Очень вежливо и быстро.»</blockquote>
+              <figcaption class="rCard__a">Елена, 1 класс</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="order">
+        <div class="container">
+          <div class="order">
+            <div class="order__left">
+              <h2 class="h2">Заявка на подбор комплекта</h2>
+              <p class="muted">
+                Заполните форму — мы свяжемся, уточним детали и предложим 2–3 варианта по бюджету.
+              </p>
+              <div class="order__points">
+                <div class="point"><span class="point__dot"></span> Ответим в течение рабочего дня</div>
+                <div class="point"><span class="point__dot"></span> Поможем с ростом/полнотой и запасом</div>
+                <div class="point"><span class="point__dot"></span> Уточним наличие и сроки</div>
+              </div>
+            </div>
+
+            <form class="form" id="orderForm" novalidate>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Имя</span>
+                  <input class="input" name="name" autocomplete="name" placeholder="Например, Ольга" required />
+                  <span class="field__error" data-error-for="name"></span>
+                </label>
+                <label class="field">
+                  <span class="field__label">Телефон</span>
+                  <input class="input" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___‑__‑__" required />
+                  <span class="field__error" data-error-for="phone"></span>
+                </label>
+              </div>
+
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Для кого</span>
+                  <select class="input" name="for" required>
+                    <option value="" selected disabled>Выберите</option>
+                    <option value="Девочка">Девочка</option>
+                    <option value="Мальчик">Мальчик</option>
+                  </select>
+                  <span class="field__error" data-error-for="for"></span>
+                </label>
+                <label class="field">
+                  <span class="field__label">Рост (см)</span>
+                  <input class="input" name="height" inputmode="numeric" placeholder="Например, 146" />
+                  <span class="field__hint">Можно примерно</span>
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label">Что ищете</span>
+                <input class="input" name="item" id="prefillItem" placeholder="Например, жилет + брюки / сарафан" />
+                <span class="field__hint">Можно указать модель из каталога выше</span>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Комментарий</span>
+                <textarea class="input input--area" name="comment" rows="4" placeholder="Цвет, школа, бюджет, сроки — что важно"></textarea>
+              </label>
+
+              <button class="btn btn--primary btn--wide" type="submit">Отправить заявку</button>
+              <p class="fineprint">
+                Нажимая «Отправить», вы соглашаетесь на обработку персональных данных для связи по заявке.
+              </p>
+
+              <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+                <div class="toast__title">Готово!</div>
+                <div class="toast__text">Заявка отправлена. Мы скоро свяжемся с вами.</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="h2">FAQ</h2>
+              <p class="muted">Ответы на популярные вопросы.</p>
+            </div>
+          </div>
+
+          <div class="faq">
+            <details class="faq__item">
+              <summary class="faq__q">Можно ли примерить перед покупкой?</summary>
+              <div class="faq__a">Да. В магазине есть примерочная. При доставке по городу можно выбрать 1–2 размера.</div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__q">Как ухаживать за формой?</summary>
+              <div class="faq__a">Обычно подходит деликатная стирка 30°C. Точные рекомендации зависят от ткани — подскажем при покупке.</div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__q">Есть ли скидки на комплект?</summary>
+              <div class="faq__a">Да, при покупке комплекта (верх + низ) часто действует скидка. Напишите — рассчитаем.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacts">
+        <div class="container">
+          <div class="contacts">
+            <div class="contacts__left">
+              <h2 class="h2">Контакты</h2>
+              <p class="muted">Замените адрес и расписание на ваши реальные данные.</p>
+
+              <div class="contactList">
+                <div class="contact">
+                  <div class="contact__k">Адрес</div>
+                  <div class="contact__v">г. Ваш город, ул. Примерная, 10</div>
+                </div>
+                <div class="contact">
+                  <div class="contact__k">Часы</div>
+                  <div class="contact__v">Пн–Сб 10:00–19:00, Вс 11:00–17:00</div>
+                </div>
+                <div class="contact">
+                  <div class="contact__k">Телефон</div>
+                  <div class="contact__v"><a class="link" href="tel:+79990000000">+7 (999) 000‑00‑00</a></div>
+                </div>
+                <div class="contact">
+                  <div class="contact__k">Мессенджеры</div>
+                  <div class="contact__v">
+                    <a class="pill pill--ghost" href="#" aria-label="WhatsApp">WhatsApp</a>
+                    <a class="pill pill--ghost" href="#" aria-label="Telegram">Telegram</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contacts__right" aria-hidden="true">
+              <div class="mapMock">
+                <div class="mapMock__pin"></div>
+                <div class="mapMock__label">Тут может быть карта (Яндекс/Google)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <div class="footer__left">
+          <div class="footer__brand">Арина</div>
+          <div class="footer__meta">Магазин школьной формы</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="#top">Наверх</a>
+          <span class="footer__dot" aria-hidden="true">•</span>
+          <span class="footer__copy">© <span id="year"></span> «Арина»</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
